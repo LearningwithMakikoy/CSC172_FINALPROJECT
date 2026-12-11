@@ -7,14 +7,14 @@
 - [x] Success criteria and project plan documented.
 - [x] Research configuration and objective matrix integrated.
 - [x] Dataset filename, worksheet, SHA-256 and dimensions verified in audit environment.
-- [ ] Reproduce Phase 1 in local environment and review outputs.
-- [ ] Commit reviewed Phase 1 milestone.
+- [x] Reproduce Phase 1 in local environment and review outputs.
+- [x] Commit reviewed Phase 1 milestone.
 
 ## Phase 2 — Data Understanding
 **Status: Existing baseline; requires validation.**
-- [ ] Verify source documentation and variable definitions.
-- [ ] Validate missingness, coverage, paired denominators and descriptive interpretations.
-- [ ] Complete relevant literature verification.
+- [x] Verify source documentation and variable definitions.
+- [x] Validate missingness, coverage, paired denominators and descriptive interpretations.
+- [x] Complete relevant literature verification.
 
 ## Phase 3 — Data Preparation
 **Status: Existing baseline; requires validation.**
