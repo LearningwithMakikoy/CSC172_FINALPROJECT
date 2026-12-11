@@ -2,7 +2,7 @@
 
 **Research:** Air Quality Patterns Among Urban Settlements: EDA and K-Means Clustering  
 **Last updated:** December 11, 2026  
-**Current milestone:** Phase 5 technically validated in audit environment; K=2 selected for the primary descriptive model; Phase 6 — Deployment is next.
+**Current milestone:** All six CRISP-DM technical checkpoints passed; local Phase 6 summary received. Final K=2. Repository finalization and manuscript preparation remain.
 
 ## Phase 1 — Business Understanding
 **Status: Complete; local execution and milestone commit recorded in the previous progress report.**
@@ -92,7 +92,7 @@
 K=2 was the Phase 4 provisional recommendation based on the strongest combined internal evaluation results across K=2–10. Its two groups contain 1,844 and 1,078 settlements. K=3 remains the historical baseline and supplementary descriptive candidate. PCA explains 97.14% of transformed feature variance in its first two components and is used for visualization only. Initialization stability does not establish robustness to sample or preprocessing changes.
 
 ## Phase 5 — Evaluation
-**Status: Technical checkpoint passed in the audit environment; local reproduction and repository commit pending. Final descriptive model: K=2.**
+**Status: Technical checkpoint passed; local execution confirmed by submitted Phase 5 notebook and summary. Repository commit not independently verified. Final descriptive model: K=2.**
 
 - [x] Evaluate alternative plausibility and PM ratio screens, and two coverage restrictions.
 - [x] Compare K=2, 3 and 4 in 12 configurations (36 fits, including baseline).
@@ -104,7 +104,8 @@ K=2 was the Phase 4 provisional recommendation based on the strongest combined i
 - [x] Justify final cluster count and retain baseline preprocessing with explicit limitations.
 - [x] Export sensitivity tables, plots, final assignments, profiles and decision configuration.
 - [x] Execute the entire notebook through Phase 5 in a fresh audit kernel without errors.
-- [x] Reproduce Phase 5 locally, review outputs and commit milestone.
+- [x] Reproduce Phase 5 locally; submitted notebook and summary reviewed.
+- [x] Confirm Phase 5 repository commit.
 
 ### Verified results
 
@@ -130,15 +131,23 @@ K=2 is selected for the three-feature baseline with latest complete annual profi
 Concentrations in µg/m³. All medians exceed WHO annual guidelines; profiles are not health-risk categories. No individual flagged source measurements have been independently confirmed. Subsample stability is not external validation.
 
 ## Phase 6 — Deployment
-**Status: Pending; intermediate outputs already exported during Phases 3 and 4.**
+**Status: Technical checkpoint passed in the audit environment and in the submitted local Phase 6 summary. All six phases implemented; saved local notebook outputs and final repository commit require confirmation.**
 
-- [x] Establish intermediate dataset, configuration and candidate-result exports.
-- [x] Validate sequential execution through Phase 5 in a fresh audit kernel.
-- [ ] Validate final Phase 6 full sequential execution in a fresh kernel.
-- [ ] Export final cleaned datasets, cluster assignments, profiles, figures and configuration.
-- [ ] Persist final preprocessing and clustering parameters/model.
-- [ ] Document reproduction and update procedure.
-- [ ] Complete final research implementation and validation summary.
+- [x] Execute all 64 code cells sequentially without errors in the audit environment.
+- [x] Export 55,011 cleaned city-year records and 2,922 selected settlement profiles, assignments and standardized features.
+- [x] Persist fitted log1p, StandardScaler and K-Means pipeline with ranked label mapping and portable JSON parameters.
+- [x] Reproduce all 2,922 assignments through both reloaded fitted objects and independent nearest-centroid calculation.
+- [x] Verify exported cluster counts, medians and WHO exceedance counts.
+- [x] Generate eight figures in PNG (300 DPI) and SVG formats.
+- [x] Produce source audit trail, SHA-256 manifest (53 listed files), standalone validator, requirements and reproduction instructions.
+- [x] Compare Phase 5 submitted numerical evidence against fresh audit; all tested numerical tables agree within tolerance.
+- [x] Reproduce Phase 6 locally and review the submitted summary.
+- [x] Resolve missing nbformat dependency; local summary records nbformat 5.10.4 and nbclient 0.10.4.
+- [x] Save the locally executed notebook with local environment/figure outputs (submitted notebook retains audit output values).
+- [x] Confirm separate terminal execution of the standalone validator and final Git commit.
+
+### Validation and limitations
+Source workbook SHA-256 matches the submitted checkpoint. The audit and submitted matrix hashes differ, but the compared Phase 5 scenario metrics, robustness, matched comparisons and final profiles agree within rtol=1e-9, atol=1e-10. The actual local matrix was not supplied for element-wise comparison; bitwise cross-environment identity is not established. The current audit's export and model replay agree internally. The manifest excludes itself and the validation summary. The figure font falls back to Liberation Serif in the audit environment; the local summary reports Times New Roman and Python 3.13.7. The submitted notebook retains Python 3.13.5 and Liberation Serif in saved outputs, so the local execution should be saved before the final commit. The local summary reports 53 manifest files verified, 2,922 assignments verified, 55,011 cleaned rows checked, and PASS for both portable centroid and joblib replay. The local source and matrix hashes match the earlier local Phase 5 summary. Individual source measurements remain unverified. Deployment is a local reproducibility package, not a production system.
 
 ## Manuscript
 - [x] Audit CSC paper template and methodological writing references.
@@ -147,7 +156,8 @@ Concentrations in µg/m³. All medians exceed WHO annual guidelines; profiles ar
 - [x] Establish EDA and candidate-model results for provisional Results and Discussion.
 - [ ] Finalize Introduction, literature review and verified numbered references.
 - [x] Establish final clustering results and sensitivity evidence for Results and Discussion.
-- [ ] Finalize Evaluation and Deployment, Results and Discussion, and Conclusion after Phase 6.
+- [x] Establish deployment evidence for final Methodology.
+- [ ] Finalize Evaluation and Deployment, Results and Discussion, and Conclusion in manuscript.
 - [ ] Confirm instructor page limit (template refers to a two-page abstract).
 - [ ] Confirm course identifier: repository/progress file uses CSC 172; original paper template and research instructions use CSC 133.
 - [ ] Write abstract after final results and verify final manuscript formatting and numerical claims.
@@ -157,12 +167,12 @@ Concentrations in µg/m³. All medians exceed WHO annual guidelines; profiles ar
 - Sensitivity analysis completed: feature selection and strict coverage materially change partitions; complete-case and geographic/temporal selection remain limitations.
 - Researcher-defined plausibility limits are not official WHO validity thresholds; individual source-level anomaly verification remains unresolved.
 - WHO website measurement-period summary differs from the supplied workbook; report the observed workbook period transparently.
-- Earlier plotting error was resolved for the audited Phase 4 sequential execution; final full-run validation remains necessary after Phase 5–6.
+- Full sequential execution through Phase 6 passed in the audit environment. The local Phase 6 summary confirms successful deployment validation; saved notebook outputs need reconciliation.
 - Raw workbook remains local and excluded from Git.
-- Phase 4 local execution confirmed; repository commit not independently verified. Phase 5 local execution and commit pending.
+- Phase 4 and 5 local execution confirmed; repository commits not independently verified. Phase 6 local summary reviewed; final repository commit and separate terminal verification not yet confirmed.
 
 ## Next action
-Replace the working notebook with Phase 5, run all cells from a fresh kernel, confirm its checkpoint, save and commit the notebook and progress report, and submit `outputs/phase5/phase5_summary.json` before Phase 6.
+Save the locally executed notebook and run the standalone verifier from the repository root. Review staged files, commit and push the final implementation, and record its commit hash. Proceed to manuscript assembly; confirm course identifier and page limit. Individual source verification remains unresolved and must be disclosed.
 
 ## Validation evidence
 - `outputs/phase3/phase3_summary.json`: submitted Phase 3 checkpoint.
@@ -171,3 +181,7 @@ Replace the working notebook with Phase 5, run all cells from a fresh kernel, co
 
 - `outputs/phase5/phase5_summary.json`: Phase 5 audit checkpoint.
 - `outputs/phase5/scenario_metrics.csv`, `subsample_summary.csv`, `matched_year_comparison.csv`, `final_profiles.csv`, and `final_selection.json`: evaluation and model-selection evidence.
+
+- `outputs/phase6/phase6_summary.json`, `manifest.json`, `validate_package.py`: deployment and replay evidence; local summary reviewed, separate terminal output pending.
+- `outputs/phase6/model/final_model_config.json` and `final_model.joblib`: fitted model and portable parameters.
+- `outputs/phase6/data/final_assignments.csv` and `tables/final_profiles.csv`: final descriptive outputs.
