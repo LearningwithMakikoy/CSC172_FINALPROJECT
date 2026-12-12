@@ -1,0 +1,2 @@
+# Phase 6 analytical outputs
+Run `python validate_package.py` in this folder. Use `--trusted-model` only for the trusted supplied joblib and matching versions. The saved pipeline accepts already screened complete annual concentrations in µg/m³, not raw WHO rows. The geographic figure is a coordinate scatter; profile error bars show interquartile ranges. Raw workbook excluded. Source values remain unverified.

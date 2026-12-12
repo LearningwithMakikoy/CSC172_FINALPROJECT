@@ -1,0 +1,4 @@
+features,year_rule,eligible,common_with_baseline,added,lost
+pm25 + pm10 + no2,2024,1802,1802,0,1120
+pm25 + no2,latest complete,3234,2922,312,0
+pm10 + no2,latest complete,4341,2922,1419,0

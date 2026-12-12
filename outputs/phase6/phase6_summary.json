@@ -1,0 +1,60 @@
+{
+  "status": "Technical checkpoint passed; manuscript and source review pending",
+  "source_sha256": "d4f128df1b4649bc7fe9e03ee32cabb00abc24725de9a1c22398966035e38bbe",
+  "matrix_sha256": "323427c6ab7e9e35931914263b358bdf11844e0c89a6d1b8a89ba6f458a82c19",
+  "final_k": 2,
+  "supplementary_k": 3,
+  "feature_matrix_shape": [
+    2922,
+    3
+  ],
+  "cleaned_records": 55011,
+  "settlements": 8011,
+  "cluster_sizes": [
+    1844,
+    1078
+  ],
+  "silhouette": 0.46103214716366636,
+  "mean_initialization_ari": 0.9998624673147944,
+  "mean_omitted_sample_ari": 0.9917998931645193,
+  "scenario_silhouette_wins": 12,
+  "individual_source_values_verified": 0,
+  "validation": {
+    "manifest_files_verified": 53,
+    "assignments_verified": 2922,
+    "cleaned_rows_checked": 55011,
+    "portable_centroid_replay": "PASS",
+    "joblib_replay": "PASS"
+  },
+  "figure_names": [
+    "crisp_dm_workflow",
+    "conceptual_framework",
+    "candidate_selection",
+    "final_pca",
+    "final_profiles",
+    "sensitivity_ari",
+    "subsample_stability",
+    "geographic_coordinates"
+  ],
+  "figure_font": "Times New Roman",
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.8.0",
+    "openpyxl": "3.1.5",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "ipykernel": "7.2.0",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.4"
+  },
+  "python": "3.13.7",
+  "limitations": "Feature reduction and strict coverage materially change partitions; year selection matters. Screens are analytical assumptions, individual source values unverified; clusters are relative descriptive profiles, not external health categories. Scenario ARI means equally weight dependent experimental scenarios and are descriptive only.",
+  "manifest_exclusions": [
+    "manifest.json",
+    "phase6_summary.json"
+  ]
+}

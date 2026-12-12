@@ -1,0 +1,24 @@
+{
+  "status": "Technical checkpoint passed; source verification and model sensitivity pending",
+  "source_sha256": "d4f128df1b4649bc7fe9e03ee32cabb00abc24725de9a1c22398966035e38bbe",
+  "raw_records": 55214,
+  "cleaned_records": 55011,
+  "removed_records": 203,
+  "screened_pollutant_values": 360,
+  "unique_flagged_source_rows": 302,
+  "eligible_profiles": 2922,
+  "feature_matrix_shape": [
+    2922,
+    3
+  ],
+  "final_k": null,
+  "scenarios": [
+    "baseline",
+    "no_researcher_screens",
+    "relaxed_screens",
+    "no_ratio_screen",
+    "coverage75_keep_unknown",
+    "coverage75_require_known"
+  ],
+  "individual_source_values_verified": 0
+}

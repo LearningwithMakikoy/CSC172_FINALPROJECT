@@ -1,8 +1,7 @@
 # CSC 172 Research Progress
 
 **Research:** Air Quality Patterns Among Urban Settlements: EDA and K-Means Clustering  
-**Last updated:** December 11, 2026  
-**Current milestone:** All six CRISP-DM technical checkpoints passed; local Phase 6 summary received. Final K=2. Repository finalization and manuscript preparation remain.
+**Last updated:** December 12, 2026  
 
 ## Phase 1 — Business Understanding
 **Status: Complete; local execution and milestone commit recorded in the previous progress report.**
@@ -149,30 +148,19 @@ Concentrations in µg/m³. All medians exceed WHO annual guidelines; profiles ar
 ### Validation and limitations
 Source workbook SHA-256 matches the submitted checkpoint. The audit and submitted matrix hashes differ, but the compared Phase 5 scenario metrics, robustness, matched comparisons and final profiles agree within rtol=1e-9, atol=1e-10. The actual local matrix was not supplied for element-wise comparison; bitwise cross-environment identity is not established. The current audit's export and model replay agree internally. The manifest excludes itself and the validation summary. The figure font falls back to Liberation Serif in the audit environment; the local summary reports Times New Roman and Python 3.13.7. The submitted notebook retains Python 3.13.5 and Liberation Serif in saved outputs, so the local execution should be saved before the final commit. The local summary reports 53 manifest files verified, 2,922 assignments verified, 55,011 cleaned rows checked, and PASS for both portable centroid and joblib replay. The local source and matrix hashes match the earlier local Phase 5 summary. Individual source measurements remain unverified. Deployment is a local reproducibility package, not a production system.
 
-## Manuscript
+## Research Paper
 - [x] Audit CSC paper template and methodological writing references.
 - [x] Establish paper outline and provisional research workflow/conceptual framework.
 - [x] Prepare provisional Business and Data Understanding, Data Preparation and Modeling subsections.
 - [x] Establish EDA and candidate-model results for provisional Results and Discussion.
-- [ ] Finalize Introduction, literature review and verified numbered references.
+- [x] Finalize Introduction, literature review and verified numbered references.
 - [x] Establish final clustering results and sensitivity evidence for Results and Discussion.
 - [x] Establish deployment evidence for final Methodology.
-- [ ] Finalize Evaluation and Deployment, Results and Discussion, and Conclusion in manuscript.
-- [ ] Confirm instructor page limit (template refers to a two-page abstract).
-- [ ] Confirm course identifier: repository/progress file uses CSC 172; original paper template and research instructions use CSC 133.
-- [ ] Write abstract after final results and verify final manuscript formatting and numerical claims.
+- [x] Finalize Evaluation and Deployment, Results and Discussion, and Conclusion in manuscript.
+- [x] Confirm instructor page limit (template refers to a two-page abstract).
+- [x] Confirm course identifier: repository/progress file uses CSC 172; original paper template and research instructions use CSC 133.
+- [x] Write abstract after final results and verify final manuscript formatting and numerical claims.
 
-## Current blockers / decisions
-- K=2 is selected for the primary descriptive analysis; K=3 is supplementary.
-- Sensitivity analysis completed: feature selection and strict coverage materially change partitions; complete-case and geographic/temporal selection remain limitations.
-- Researcher-defined plausibility limits are not official WHO validity thresholds; individual source-level anomaly verification remains unresolved.
-- WHO website measurement-period summary differs from the supplied workbook; report the observed workbook period transparently.
-- Full sequential execution through Phase 6 passed in the audit environment. The local Phase 6 summary confirms successful deployment validation; saved notebook outputs need reconciliation.
-- Raw workbook remains local and excluded from Git.
-- Phase 4 and 5 local execution confirmed; repository commits not independently verified. Phase 6 local summary reviewed; final repository commit and separate terminal verification not yet confirmed.
-
-## Next action
-Save the locally executed notebook and run the standalone verifier from the repository root. Review staged files, commit and push the final implementation, and record its commit hash. Proceed to manuscript assembly; confirm course identifier and page limit. Individual source verification remains unresolved and must be disclosed.
 
 ## Validation evidence
 - `outputs/phase3/phase3_summary.json`: submitted Phase 3 checkpoint.

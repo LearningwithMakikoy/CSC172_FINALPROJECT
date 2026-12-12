@@ -92,5 +92,3 @@ For a new WHO release, archive the original baseline; verify schema, units, sour
 ## Limitations and appropriate use
 The 36.5% complete-case inclusion rate, geographically uneven monitoring, varying years/station types and coverage, and uncertain screening assumptions constrain interpretation. Individual flagged values are unverified. Feature reduction and strict coverage materially change partitions. The moderate silhouette indicates imperfect separation; internal ARI does not establish external validity. Use outputs for exploratory comparative research, not health-risk classification, country ranking, causal attribution or regulatory compliance.
 
-## Manuscript
-The research paper is a separate deliverable. Finalize literature and numbered citations, verify instructor page limit and course code, adapt figures to the prescribed typography, write the abstract and conclusion from final evidence, and confirm any required AI-assistance disclosure. The notebook records the original scaffold assistance and subsequent ChatGPT-assisted implementation; the researcher must review the results and comply with course policies.

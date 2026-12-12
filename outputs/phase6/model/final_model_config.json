@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "source": {
+    "filename": "who-ambient-air-quality-database-version-2026-v8.xlsx",
+    "worksheet": "GlobalCity_Db_V8.0_2026-06-28",
+    "size_bytes": 2042679,
+    "sha256": "d4f128df1b4649bc7fe9e03ee32cabb00abc24725de9a1c22398966035e38bbe",
+    "raw_rows": 55214,
+    "raw_columns": 21,
+    "version": "8.0",
+    "recorded_download_date": "2026-11-12"
+  },
+  "feature_order": [
+    "pm25",
+    "pm10",
+    "no2"
+  ],
+  "units": "\u00b5g/m\u00b3",
+  "preprocessing": {
+    "lower": {
+      "pm25": 0.1,
+      "pm10": 0.1,
+      "no2": 0.1
+    },
+    "upper": {
+      "pm25": 250,
+      "pm10": 600,
+      "no2": 250
+    },
+    "ratio": 1.1,
+    "coverage": 0,
+    "unknown_coverage": "keep",
+    "year_min": 1990,
+    "year_max": 2026
+  },
+  "selection": "latest complete year per country-city",
+  "transformation": "log1p then StandardScaler",
+  "scaler_mean": [
+    2.7034105948964156,
+    3.2872735240508306,
+    2.744739112822659
+  ],
+  "scaler_scale": [
+    0.6355462670311576,
+    0.6879918815987158,
+    0.6912080326092475
+  ],
+  "centers": [
+    [
+      -0.6113761729494391,
+      -0.6155512467956762,
+      -0.4130911800435156
+    ],
+    [
+      1.0427360283082105,
+      1.049856848701514,
+      0.7045499570742197
+    ]
+  ],
+  "ranked_label_map": {
+    "0": 1,
+    "1": 2
+  },
+  "profile_names": {
+    "1": "Relatively lower concentrations",
+    "2": "Relatively elevated concentrations"
+  },
+  "model_parameters": {
+    "algorithm": "lloyd",
+    "copy_x": true,
+    "init": "k-means++",
+    "max_iter": 300,
+    "n_clusters": 2,
+    "n_init": 10,
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "final_k": 2,
+  "supplementary_k": 3,
+  "matrix_sha256": "323427c6ab7e9e35931914263b358bdf11844e0c89a6d1b8a89ba6f458a82c19",
+  "python": "3.13.7",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.8.0",
+    "openpyxl": "3.1.5",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "ipykernel": "7.2.0",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.4"
+  },
+  "limitations": "Feature reduction and strict coverage materially change partitions; year selection matters. Screens are analytical assumptions, individual source values unverified; clusters are relative descriptive profiles, not external health categories. Scenario ARI means equally weight dependent experimental scenarios and are descriptive only."
+}

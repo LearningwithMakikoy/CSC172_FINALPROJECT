@@ -1,0 +1,4 @@
+pollutant,available_measurements,coverage_known,coverage_unknown,known_below_75pct,median_known_coverage_pct
+pm25,31425,26496,4929,2963,97.0
+pm10,39856,34209,5647,3182,97.0
+no2,37796,34674,3122,2216,96.0

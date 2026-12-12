@@ -1,0 +1,29 @@
+{
+  "final_k": 2,
+  "supplementary_k": 3,
+  "features": [
+    "pm25",
+    "pm10",
+    "no2"
+  ],
+  "preprocessing": {
+    "lower": {
+      "pm25": 0.1,
+      "pm10": 0.1,
+      "no2": 0.1
+    },
+    "upper": {
+      "pm25": 250,
+      "pm10": 600,
+      "no2": 250
+    },
+    "ratio": 1.1,
+    "coverage": 0,
+    "unknown_coverage": "keep",
+    "year_min": 1990,
+    "year_max": 2026
+  },
+  "selection": "latest complete year per country-city",
+  "basis": "Best baseline silhouette, Davies-Bouldin and Calinski-Harabasz; highest silhouette within each tested scenario; highest mean scenario ARI and mean omitted-profile ARI among K=2,3,4. K=3 offers additional descriptive detail but weaker separation.",
+  "limitations": "Feature reduction and strict coverage materially change partitions; year selection matters. Screens are analytical assumptions, individual source values unverified; clusters are relative descriptive profiles, not external health categories. Scenario ARI means equally weight dependent experimental scenarios and are descriptive only."
+}

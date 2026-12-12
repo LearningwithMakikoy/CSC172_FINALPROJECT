@@ -1,0 +1,156 @@
+{
+  "status": "Technical checkpoint passed; final K and robustness pending",
+  "source_sha256": "d4f128df1b4649bc7fe9e03ee32cabb00abc24725de9a1c22398966035e38bbe",
+  "matrix_sha256": "323427c6ab7e9e35931914263b358bdf11844e0c89a6d1b8a89ba6f458a82c19",
+  "feature_matrix_shape": [
+    2922,
+    3
+  ],
+  "candidate_k": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "highest_silhouette_k": 2,
+  "provisional_recommendation": 2,
+  "historical_baseline_k": 3,
+  "final_k": null,
+  "metrics": [
+    {
+      "k": 2,
+      "inertia": 4164.459641382238,
+      "silhouette": 0.46103214716366636,
+      "davies_bouldin": 0.8049257273479247,
+      "calinski_harabasz": 3226.483499083526,
+      "min_cluster_size": 1078,
+      "max_cluster_size": 1844,
+      "negative_silhouette_pct": 0.37645448323066394,
+      "n_iter": 7
+    },
+    {
+      "k": 3,
+      "inertia": 2999.9342960783965,
+      "silhouette": 0.364121685830609,
+      "davies_bouldin": 0.9451088083059666,
+      "calinski_harabasz": 2805.2579827238505,
+      "min_cluster_size": 732,
+      "max_cluster_size": 1361,
+      "negative_silhouette_pct": 2.4640657084188913,
+      "n_iter": 5
+    },
+    {
+      "k": 4,
+      "inertia": 2423.852890250931,
+      "silhouette": 0.3267686604072484,
+      "davies_bouldin": 0.9838380261878484,
+      "calinski_harabasz": 2545.061831849794,
+      "min_cluster_size": 468,
+      "max_cluster_size": 1054,
+      "negative_silhouette_pct": 4.312114989733059,
+      "n_iter": 9
+    },
+    {
+      "k": 5,
+      "inertia": 2095.9823860993374,
+      "silhouette": 0.3317137167719204,
+      "davies_bouldin": 0.9781612069307062,
+      "calinski_harabasz": 2320.7875750318844,
+      "min_cluster_size": 423,
+      "max_cluster_size": 1016,
+      "negative_silhouette_pct": 3.1827515400410675,
+      "n_iter": 34
+    },
+    {
+      "k": 6,
+      "inertia": 1846.9266384648076,
+      "silhouette": 0.3033425446710189,
+      "davies_bouldin": 1.0341724558752656,
+      "calinski_harabasz": 2184.8397052794858,
+      "min_cluster_size": 280,
+      "max_cluster_size": 860,
+      "negative_silhouette_pct": 3.798767967145791,
+      "n_iter": 14
+    },
+    {
+      "k": 7,
+      "inertia": 1639.356068026857,
+      "silhouette": 0.3104991043479715,
+      "davies_bouldin": 0.9490226146048221,
+      "calinski_harabasz": 2112.0612726236213,
+      "min_cluster_size": 145,
+      "max_cluster_size": 803,
+      "negative_silhouette_pct": 3.9014373716632447,
+      "n_iter": 37
+    },
+    {
+      "k": 8,
+      "inertia": 1467.6568885358843,
+      "silhouette": 0.2913384831450135,
+      "davies_bouldin": 0.9951343376748878,
+      "calinski_harabasz": 2070.156069046666,
+      "min_cluster_size": 128,
+      "max_cluster_size": 593,
+      "negative_silhouette_pct": 4.414784394250513,
+      "n_iter": 48
+    },
+    {
+      "k": 9,
+      "inertia": 1329.0094999422518,
+      "silhouette": 0.3054810121920391,
+      "davies_bouldin": 0.9737915268882558,
+      "calinski_harabasz": 2037.6523657653825,
+      "min_cluster_size": 73,
+      "max_cluster_size": 558,
+      "negative_silhouette_pct": 3.0800821355236137,
+      "n_iter": 26
+    },
+    {
+      "k": 10,
+      "inertia": 1239.6492554427355,
+      "silhouette": 0.29226392645998406,
+      "davies_bouldin": 0.9863685824501381,
+      "calinski_harabasz": 1964.4305062316948,
+      "min_cluster_size": 63,
+      "max_cluster_size": 486,
+      "negative_silhouette_pct": 3.045859000684463,
+      "n_iter": 35
+    }
+  ],
+  "stability": [
+    {
+      "k": 2,
+      "mean_ari": 0.9998624673147944,
+      "min_ari": 0.9986246731479436,
+      "sd_ari": 0.00043491653796876576,
+      "pairwise_mean_ari": 0.9997249346295887,
+      "pairwise_min_ari": 0.9986246731479436
+    },
+    {
+      "k": 3,
+      "mean_ari": 0.9935902733759538,
+      "min_ari": 0.9934793485224017,
+      "sd_ari": 0.00035077518634570525,
+      "pairwise_mean_ari": 0.9997776352890545,
+      "pairwise_min_ari": 0.9988881764452724
+    },
+    {
+      "k": 4,
+      "mean_ari": 0.9242926578776409,
+      "min_ari": 0.8790345360366147,
+      "sd_ari": 0.03662064987656732,
+      "pairwise_mean_ari": 0.9228974208584725,
+      "pairwise_min_ari": 0.8274159555947432
+    }
+  ],
+  "pca_variance": [
+    0.7784450904396589,
+    0.19297368263091816
+  ],
+  "individual_source_values_verified": 0
+}

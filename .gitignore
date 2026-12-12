@@ -6,12 +6,6 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 .env
-# Keep source datasets local; track only instructions
-data/*
-!data/README.md
-# Generated outputs (selectively add final publication artifacts later)
-outputs/
-artifacts/
 # OS metadata
 .DS_Store
 Thumbs.db

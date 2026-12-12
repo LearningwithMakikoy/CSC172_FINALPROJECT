@@ -1,0 +1,22 @@
+source_column,analytical_name,dtype,missing,role,unit
+who_region,region,object,74,context / key,—
+iso3,iso3,object,0,context / key,—
+country_name,country,object,74,context / key,—
+city,city,object,0,context / key,—
+year,year,float64,3,context / key,year
+version,—,object,0,source metadata,—
+pm10_concentration,pm10,float64,15228,feature,µg/m³
+pm25_concentration,pm25,float64,23652,feature,µg/m³
+no2_concentration,no2,float64,17109,feature,µg/m³
+pm10_tempcov,pm10_cov,float64,20761,context / key,%
+pm25_tempcov,pm25_cov,float64,28559,context / key,%
+no2_tempcov,no2_cov,float64,20381,context / key,%
+type_of_stations,station_type,object,0,context / key,—
+number_stations,—,int64,0,source metadata,—
+reference,—,object,0,source metadata,—
+web_link,—,object,0,source metadata,—
+population,population,float64,29380,context / key,persons
+population_source,—,object,0,source metadata,—
+latitude,latitude,float64,0,context / key,degrees
+longitude,longitude,float64,0,context / key,degrees
+who_ms,—,int64,0,source metadata,—

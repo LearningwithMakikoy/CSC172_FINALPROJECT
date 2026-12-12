@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="486.72pt" height="249.12pt" viewBox="0 0 486.72 249.12" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-12T15:02:04.011023</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 249.12 
+L 486.72 249.12 
+L 486.72 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.56 49.743 
+L 440.16 49.743 
+Q 444.096 49.743 444.096 48.276 
+L 444.096 16.002 
+Q 444.096 14.535 440.16 14.535 
+L 46.56 14.535 
+Q 42.624 14.535 42.624 16.002 
+L 42.624 48.276 
+Q 42.624 49.743 46.56 49.743 
+z
+" clip-path="url(#p5192fde84f)" style="fill: #e9eef3; stroke: #40576c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 46.56 99.621 
+L 440.16 99.621 
+Q 444.096 99.621 444.096 98.154 
+L 444.096 65.88 
+Q 444.096 64.413 440.16 64.413 
+L 46.56 64.413 
+Q 42.624 64.413 42.624 65.88 
+L 42.624 98.154 
+Q 42.624 99.621 46.56 99.621 
+z
+" clip-path="url(#p5192fde84f)" style="fill: #e9eef3; stroke: #40576c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 15.072 170.037 
+L 227.616 170.037 
+Q 231.552 170.037 231.552 168.57 
+L 231.552 118.692 
+Q 231.552 117.225 227.616 117.225 
+L 15.072 117.225 
+Q 11.136 117.225 11.136 118.692 
+L 11.136 168.57 
+Q 11.136 170.037 15.072 170.037 
+z
+" clip-path="url(#p5192fde84f)" style="fill: #e9eef3; stroke: #40576c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 259.104 170.037 
+L 471.648 170.037 
+Q 475.584 170.037 475.584 168.57 
+L 475.584 118.692 
+Q 475.584 117.225 471.648 117.225 
+L 259.104 117.225 
+Q 255.168 117.225 255.168 118.692 
+L 255.168 168.57 
+Q 255.168 170.037 259.104 170.037 
+z
+" clip-path="url(#p5192fde84f)" style="fill: #e9eef3; stroke: #40576c; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 46.56 234.585 
+L 440.16 234.585 
+Q 444.096 234.585 444.096 233.118 
+L 444.096 194.976 
+Q 444.096 193.509 440.16 193.509 
+L 46.56 193.509 
+Q 42.624 193.509 42.624 194.976 
+L 42.624 233.118 
+Q 42.624 234.585 46.56 234.585 
+z
+" clip-path="url(#p5192fde84f)" style="fill: #e9eef3; stroke: #40576c; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(191.3375 29.86475)">WHO V8.0: PM2.5, PM10, NO₂</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(179.27125 38.242)">Location, year and monitoring metadata</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(171.825 79.73525)">Reconstruction, normalization and screening</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(204.525 88.1275)">55,011 city-year records</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(85.3565 137.168125)">EDA: available values</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(79.024 145.545375)">Distributions, exceedance,</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(75.58525 153.922625)">correlations, region and year</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(327.496625 137.168125)">2,922 complete profiles</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(326.051625 145.545375)">log1p → StandardScaler</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(327.352875 153.937625)">K-Means; K=2 selected</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(192.15375 211.77275)">Evaluation and research outputs</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman'; fill: #262626" transform="translate(166.82 220.15)">Relative profiles, sensitivity and reproducibility</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 243.36 50.274501 
+Q 243.36 57.077142 243.36 62.761749 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+    <path d="M 244.96 59.561749 
+L 243.36 62.761749 
+L 241.76 59.561749 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 162.829209 98.997632 
+Q 142.599911 108.422296 123.384057 117.374804 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+    <path d="M 126.960397 117.47374 
+L 123.384057 117.374804 
+L 125.60901 114.573093 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 323.883199 99.02521 
+Q 343.335378 108.423473 361.780863 117.335354 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+    <path d="M 359.595588 114.502586 
+L 361.780863 117.335354 
+L 358.203484 117.383913 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 122.270728 169.596649 
+Q 142.5981 181.77282 161.966344 193.37447 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+    <path d="M 160.043349 190.357504 
+L 161.966344 193.37447 
+L 158.398974 193.102687 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 362.889382 169.62566 
+Q 343.335302 181.77244 324.730935 193.329268 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+    <path d="M 328.293446 192.999847 
+L 324.730935 193.329268 
+L 326.604905 190.281607 
+" style="fill: none; stroke: #40576c; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5192fde84f">
+   <rect x="7.2" y="7.2" width="472.32" height="234.72"/>
+  </clipPath>
+ </defs>
+</svg>
